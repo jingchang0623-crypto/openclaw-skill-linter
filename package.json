@@ -1,0 +1,40 @@
+{
+  "name": "openclaw-skill-linter",
+  "version": "1.0.0",
+  "description": "A lightweight linter for validating OpenClaw Skills files against best practices",
+  "main": "skill-linter.js",
+  "bin": {
+    "skill-linter": "./skill-linter.js"
+  },
+  "scripts": {
+    "test": "node skill-linter.js --dir ./test-skills/",
+    "lint": "node skill-linter.js"
+  },
+  "keywords": [
+    "openclaw",
+    "skill",
+    "linter",
+    "ai",
+    "agent",
+    "validation",
+    "best-practices"
+  ],
+  "author": "妙趣AI (https://miaoquai.com)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jingchang0623-crypto/openclaw-skill-linter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jingchang0623-crypto/openclaw-skill-linter/issues"
+  },
+  "homepage": "https://miaoquai.com",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "skill-linter.js",
+    "README.md",
+    "LICENSE"
+  ]
+}
